@@ -1,1 +1,1 @@
-Welcome to the EMU-Survey wiki!
+Use the right navigation
