@@ -1,3 +1,11 @@
-It seems like we'll want to create a [Google Apps Script](https://developers.google.com/apps-script/) and deploy it as a [Google Sites Gadget](https://developers.google.com/apps-script/guides/web). After taking a look at the [Google Forms API](https://developers.google.com/apps-script/reference/forms/), it seems that we may not need to have a separate database service. More specifically, the Form method [getResponses()](https://developers.google.com/apps-script/reference/forms/form#getResponses()) indicates that responses are conveniently stored within each form and won't need to be stored in an external database.
+* Team 3
+* The product will ask the users a series of questions then store their data into a graph or chart. It will give them there best style of learning with a graph. Administrators will also be able to look at the data as a whole as graphs, as well as edit the questions or create new ones.
+* Kyle Johnson, Jonathon Patterson, Jacob Hertzler, Tim Martin, and Joel Christophel.
+* Project Timeline
 
-For a list of individual requirements, see [Issues](https://github.com/joelamos/EMU-Survey/issues).
+Current Tasks:
+Jonathan - wiki management
+Kyle - researching ways to manage data 
+Joel - research/find api for forms
+Jacob - researching/finding graphical representations of data 
+Tim - looking at project management tools
