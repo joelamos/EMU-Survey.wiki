@@ -5,7 +5,11 @@
 
 ## Current tasks
 **Jonathan** - wiki management
-**Kyle** - researching ways to manage data 
+
+**Kyle** - researching ways to manage data
+
 **Joel** - research/find api for forms
-**Jacob** - researching/finding graphical representations of data 
+
+**Jacob** - researching/finding graphical representations of data
+
 **Tim** - looking at project management tools
