@@ -3,9 +3,9 @@
 * Kyle Johnson, Jonathon Patterson, Jacob Hertzler, Tim Martin, and Joel Christophel.
 * Project Timeline
 
-Current Tasks:
-Jonathan - wiki management
-Kyle - researching ways to manage data 
-Joel - research/find api for forms
-Jacob - researching/finding graphical representations of data 
-Tim - looking at project management tools
+## Current tasks
+**Jonathan** - wiki management
+**Kyle** - researching ways to manage data 
+**Joel** - research/find api for forms
+**Jacob** - researching/finding graphical representations of data 
+**Tim** - looking at project management tools
