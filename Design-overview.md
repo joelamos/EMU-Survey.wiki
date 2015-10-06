@@ -1,5 +1,7 @@
 We will create a [Google Apps Script](https://developers.google.com/apps-script/) and deploy it as a [Google Sites Gadget](https://developers.google.com/apps-script/guides/web). We will interact with Google Forms and Google Slides via the [Forms Service](https://developers.google.com/apps-script/reference/forms/) and the [Spreadsheet Service](https://developers.google.com/apps-script/reference/spreadsheet/).
 
+All of our system's data will be stored in the Google Drive of an EMU administrator account. A folder in Drive will be reserved for forms created by the system and spreadsheets containing any other data we may need to store.
+
 This page should include:
 * A list of core assumptions and constraints including the system(s) on which the product will run.
 * A high-level conceptual (logical view of the product and its major components. Diagrams are encouraged.
