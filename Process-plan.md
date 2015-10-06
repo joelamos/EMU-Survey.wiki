@@ -4,15 +4,12 @@
 * Project Timeline
 
 ## Current tasks
-**Jonathan** - Create a working interface
+**Jonathan** - Learn about appscript/javascript
 
-**Kyle** - Create a working interface
+**Kyle** - Work on style formatting
 
-**Joel** - Create a working interface
+**Joel** - Mockups for interface
 
-**Jacob** - Create a working interface
+**Jacob** - Organize/prep issues
 
-**Tim** - Create a working interface
-
-Interface = Asking a question and returning their answer.
-Loser buys pizza for everyone.
+**Tim** - Learn about appscript/javascript
