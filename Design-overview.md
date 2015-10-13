@@ -2,7 +2,7 @@ We will create a [Google Apps Script](https://developers.google.com/apps-script/
 
 All of our system's data will be stored in the Google Drive of an EMU administrator account. A folder in Drive will be reserved for forms created by the system and spreadsheets containing any other data we may need to store.
 
-![Concept design for sending forms](http://imgur.com/Aghir9O)
+![Concept design for sending forms](http://i.imgur.com/Aghir9O.png)
 
 This page should include:
 * A list of core assumptions and constraints including the system(s) on which the product will run.
