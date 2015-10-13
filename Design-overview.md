@@ -5,7 +5,7 @@ All of our system's data will be stored in the Google Drive of an EMU administra
 ## Concept art
 * [Sending a form](http://i.imgur.com/Aghir9O.png)
 
-This page should include:
+## This page should include...
 * A list of core assumptions and constraints including the system(s) on which the product will run.
 * A high-level conceptual (logical view of the product and its major components. Diagrams are encouraged.
 * An overview of the user interface using prototypes, diagrams, and simple descriptions of expected user actions.
